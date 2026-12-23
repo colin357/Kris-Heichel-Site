@@ -308,6 +308,7 @@ export function page({ path, title, description, body, crumbs, schema = [], ogIm
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="-7_nhrzWTYkYrRQ0U1SgauzVlhR1ib0i9-pYWM1B1Js" />
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
