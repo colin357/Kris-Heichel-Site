@@ -1,6 +1,56 @@
 // Blog posts. URLs match the original site so existing links and rankings carry over.
 export const POSTS = [
   {
+    slug: 'mortgages-for-mayo-clinic-employees-rochester-mn',
+    title: 'Mortgages for Mayo Clinic Employees and Medical Professionals in Rochester, MN',
+    date: '2026-12-29',
+    categories: ['Loan Process'],
+    image: ['rochester-skyline', 'Downtown Rochester and the Zumbro River from above'],
+    description: 'Buying a home in Rochester, MN for a job at Mayo Clinic? How offer-letter income, residency and fellowship pay, student loans and relocation timing work, from the Heichel Team at Fairway.',
+    excerpt: 'Mayo Clinic is Rochester’s largest employer, so a big share of the buyers we help are nurses, residents, physicians and researchers who are new to town, sometimes before their first day on the job.',
+    summary: 'The Heichel Team at Fairway, with an office in Rochester, helps Mayo Clinic employees and other medical professionals buy homes in Rochester and Southeast Minnesota. Many buyers can qualify on a signed, non-contingent offer letter before their start date, residents and fellows can often use their contract income, and how student loans are counted depends on the loan type. Start the pre-approval before you house-hunt so your move-in date and closing line up.',
+    faqs: [
+      ['Can I buy a house in Rochester before I start at Mayo Clinic?', 'Often, yes. Many loan programs let us use a signed, non-contingent offer letter as income when your start date falls within a set window after closing. We may need to see reserves to cover the gap, so talk with us early.'],
+      ['Can medical residents and fellows get a mortgage?', 'Yes. Residency and fellowship contracts can usually be used as income. The details, like how much of the contract is left and what comes next, matter, so we review the contract before you shop.'],
+      ['How are student loans counted for a mortgage?', 'It depends on the loan. Some programs use your documented income-driven payment, and others use a percentage of the balance when the payment is low or deferred. With large medical school balances that difference can change what you qualify for, so we price more than one option.'],
+      ['Can I get pre-approved from out of state?', 'Yes. The whole pre-approval can be done online and by phone, so you can shop for a Rochester home with a pre-approval letter in hand before you move.'],
+      ['Which neighborhoods are near Mayo Clinic?', 'Buyers who want to be close to the downtown campus often look at Pill Hill, Kutzky Park and Slatterly Park, while others choose northwest and southeast Rochester, Byron, Stewartville or Kasson for more space. Your Realtor can help you weigh commute and price.'],
+    ],
+    body: `
+<h2>Do lenders in Rochester work with Mayo Clinic employees?</h2>
+<p>Yes. Mayo Clinic is the largest employer in Rochester, and a large share of the buyers the Heichel Team helps from our Rochester office are nurses, residents, fellows, physicians, researchers and staff, many of them relocating. What makes these loans different isn’t the employer. It’s the timing and the income: a new offer letter, a residency contract, a large student loan balance, and a move date that can’t slip.</p>
+
+<h2>Buying before your first day</h2>
+<p>Many loan programs allow a signed, non-contingent offer letter to be used as income when your start date is close to closing. Lenders usually want the offer in writing with your salary and start date, and some ask for reserves to cover the months before your first paycheck. Tell us your start date first and we will work backward from it.</p>
+
+<h2>Residents, fellows and new attendings</h2>
+<ul class="checks">
+<li><strong>Residency and fellowship pay:</strong> the contract can usually be used as income. We look at how long it runs and what comes after.</li>
+<li><strong>Moving from training to attending:</strong> a signed employment contract can often be used before the higher pay starts.</li>
+<li><strong>Student loans:</strong> some loans count your documented income-driven payment, others count a percentage of the balance. We price more than one loan type so you can see the difference.</li>
+</ul>
+
+<h2>Options worth comparing</h2>
+<table class="facts">
+<thead><tr><th scope="col">Loan</th><th scope="col">Why medical buyers look at it</th></tr></thead>
+<tbody>
+<tr><th scope="row">Conventional, 3% to 5% down</th><td>Low down payment, and mortgage insurance can come off later as you build equity.</td></tr>
+<tr><th scope="row">FHA</th><td>3.5% down and more flexible on credit and debt-to-income.</td></tr>
+<tr><th scope="row">VA</th><td>Zero down for eligible veterans and service members. <a href="/va-benefits">Learn more</a>.</td></tr>
+<tr><th scope="row">Minnesota Housing programs</th><td>First-time buyer loans and down payment help with income and price limits. See our <a href="/mortgage-lender/rochester-mn">Rochester page</a>.</td></tr>
+</tbody></table>
+
+<h2>A simple plan for relocating to Rochester</h2>
+<ol>
+<li>Get pre-approved online before your house-hunting trip.</li>
+<li>Line up a Realtor who knows the neighborhoods near the campus you will work at.</li>
+<li>Set your closing date around your start date and your lease or home sale.</li>
+<li>Keep your finances steady until closing: no new credit, no large undocumented deposits.</li>
+</ol>
+<p>Whether you are joining Mayo Clinic, Olmsted Medical Center or another employer in Southeast Minnesota, the Heichel Team can walk you through it. <a href="/schedule">Schedule a call</a>.</p>
+`,
+  },
+  {
     slug: 'renovation-loan-guide-designing-your-home-in-se-minnesota',
     title: 'Renovation Loan Guide: Designing Your Home in SE Minnesota',
     date: '2026-06-29',
