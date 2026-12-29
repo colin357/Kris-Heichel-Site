@@ -1,6 +1,6 @@
 # yourwaymortgage.com — The Heichel Team
 
-Rebuild of [yourwaymortgage.com](https://yourwaymortgage.com/) (Kris Heichel, The Heichel Team at Fairway Home Mortgage) as a fast static site. The design, colors, imagery, copy and URLs match the original. Changes were made only for readability and AEO (answer engine optimization).
+Rebuild of [yourwaymortgage.com](https://www.yourwaymortgage.com/) (Kris Heichel, The Heichel Team at Fairway Home Mortgage) as a fast static site. The design, colors, imagery, copy and URLs match the original. Changes were made only for readability and AEO (answer engine optimization).
 
 ## Quick start
 

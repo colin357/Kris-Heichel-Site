@@ -25,7 +25,7 @@ const FORM_LABELS = {
 // Fields that map to standard Salesforce Lead fields; everything else goes into the description.
 const STANDARD = new Set(['first_name', 'last_name', 'name', 'email', 'phone', 'address']);
 const SKIP = new Set(['form-name', 'company', 'page', 'bot-field']);
-const SITE_URL = 'https://yourwaymortgage.com';
+const SITE_URL = 'https://www.yourwaymortgage.com';
 
 const clean = (v, max = 255) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
 const titleCase = (k) => k.replace(/[_-]+/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
