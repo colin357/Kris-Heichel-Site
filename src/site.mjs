@@ -1,6 +1,6 @@
 // Central business facts. Update here and every page, schema block and llms.txt picks it up.
 export const SITE = {
-  url: 'https://yourwaymortgage.com',
+  url: 'https://www.yourwaymortgage.com',
   name: 'The Heichel Team',
   legalName: 'The Heichel Team at Fairway Home Mortgage',
   tagline: 'Reliable Mortgage Solutions Tailored To You',
